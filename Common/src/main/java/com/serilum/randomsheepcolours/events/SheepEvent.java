@@ -1,6 +1,6 @@
 package com.serilum.randomsheepcolours.events;
 
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 import com.serilum.randomsheepcolours.util.Reference;
 import com.serilum.randomsheepcolours.util.Util;
 import net.minecraft.network.chat.Component;

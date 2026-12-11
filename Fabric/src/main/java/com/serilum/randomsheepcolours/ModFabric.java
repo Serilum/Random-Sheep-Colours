@@ -1,7 +1,7 @@
 package com.serilum.randomsheepcolours;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.randomsheepcolours.events.SheepEvent;
 import com.serilum.randomsheepcolours.util.Reference;
 import net.fabricmc.api.ModInitializer;

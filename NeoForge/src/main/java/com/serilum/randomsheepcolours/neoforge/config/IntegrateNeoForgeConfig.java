@@ -1,7 +1,7 @@
 package com.serilum.randomsheepcolours.neoforge.config;
 
 import com.serilum.randomsheepcolours.util.Reference;
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import net.minecraft.client.gui.screens.Screen;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.ModLoadingContext;
