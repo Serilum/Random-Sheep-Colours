@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "randomsheepcolours",
-  "version": "3.6",
+  "version": "3.7",
 
   "name": "Random Sheep Colours",
   "description": "Gives new sheep spawns a random wool colour based on a configurable list.",
@@ -23,7 +23,7 @@
     "fabric-api": "*",
     "minecraft": ">=26.4",
     "java": ">=25",
-    "collective": ">=9.2"
+    "collective": ">=9.6"
   },
 
   "custom": {

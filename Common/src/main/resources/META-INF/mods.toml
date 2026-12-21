@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="randomsheepcolours"
-version="3.6"
+version="3.7"
 displayName="Random Sheep Colours"
 displayURL="https://serilum.com/mod/random-sheep-colours"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.randomsheepcolours]]
     modId="collective"
     mandatory=true
-    versionRange="[9.2,)"
+    versionRange="[9.6,)"
     ordering="NONE"
     side="BOTH"
 
