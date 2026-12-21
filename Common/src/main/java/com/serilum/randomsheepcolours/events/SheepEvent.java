@@ -13,8 +13,8 @@ import net.minecraft.world.level.Level;
 import java.util.Set;
 
 public class SheepEvent {
-	public static void onSheepSpawn(Level world, Entity entity) {
-		if (world.isClientSide()) {
+	public static void onSheepSpawn(Level level, Entity entity) {
+		if (level.isClientSide()) {
 			return;
 		}
 		
@@ -52,6 +52,7 @@ public class SheepEvent {
 			if (randomcolour == null) {
 				sheep.setCustomName(Component.literal("jeb_"));
 				sheep.setCustomNameVisible(false);
+				sheep.addTag(Reference.MOD_ID + ".jeb");
 			}
 			else {
 				sheep.setColor(randomcolour);
